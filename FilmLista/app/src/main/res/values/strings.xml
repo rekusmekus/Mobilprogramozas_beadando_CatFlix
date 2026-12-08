@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"Catflix"</string>
+
+    <string name="title_new_film">Új film</string>
+    <string name="title_edit_film">Film szerkesztése</string>
+
+    <string name="empty_list">Még nincs film a listában.\nA + gombbal adhatsz hozzá újat.</string>
+    <string name="add_film">Film hozzáadása</string>
+    <string name="delete_film">Film törlése</string>
+
+    <string name="hint_title">Cím</string>
+    <string name="hint_director">Rendező</string>
+    <string name="hint_year">Megjelenés éve</string>
+    <string name="label_rating">Értékelés</string>
+    <string name="label_watched">Megnéztem</string>
+    <string name="save">Mentés</string>
+
+    <string name="error_title_required">A cím megadása kötelező</string>
+    <string name="error_year_invalid">Adj meg érvényes évet (1888 és 2100 között)</string>
+
+    <string name="delete_dialog_title">Film törlése</string>
+    <string name="delete_dialog_message">Biztosan törlöd ezt: %1$s?</string>
+    <string name="delete_yes">Törlés</string>
+    <string name="cancel">Mégse</string>
+    <string name="film_deleted">Film törölve</string>
+    <string name="undo">Visszavonás</string>
+
+    <string name="film_info">%1$s · %2$d</string>
+    <string name="director_unknown">Ismeretlen rendező</string>
+
+    <string-array name="film_genres">
+        <item>Vígjáték</item>
+        <item>Dráma</item>
+        <item>Akció</item>
+        <item>Sci-fi</item>
+        <item>Horror</item>
+        <item>Animáció</item>
+        <item>Romantikus</item>
+        <item>Thriller</item>
+    </string-array>
+
+</resources>
